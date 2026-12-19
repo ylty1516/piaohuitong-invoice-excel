@@ -1,0 +1,272 @@
+[
+  {
+    "filename": "01_增值税电子普通发票_滴滴出行.pdf",
+    "kind": "vat_pdf",
+    "invoiceType": "增值税电子普通发票",
+    "invoiceCode": "011002300111",
+    "invoiceNumber": "48291035",
+    "issueDate": "2026-12-05",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "滴滴出行科技有限公司",
+    "sellerTaxId": "911201163409833307",
+    "items": [
+      {
+        "name": "*运输服务*客运服务费",
+        "spec": "",
+        "unit": "次",
+        "qty": "1",
+        "price": "188.68",
+        "amount": 188.68,
+        "taxRate": "6%",
+        "taxAmount": 11.32
+      }
+    ],
+    "itemName": "*运输服务*客运服务费",
+    "amountExclTax": 188.68,
+    "taxRate": "6%",
+    "taxAmount": 11.32,
+    "totalAmount": 200.0,
+    "totalUpper": "贰佰元整",
+    "remark": "行程：北京西站-中关村软件园 订单DD2026120501",
+    "checkCode": "84920 18374 62910 38472",
+    "issuer": "王芳"
+  },
+  {
+    "filename": "02_增值税专用发票_阿里云计算.pdf",
+    "kind": "vat_pdf",
+    "invoiceType": "增值税专用发票",
+    "invoiceCode": "3300234130",
+    "invoiceNumber": "19482761",
+    "issueDate": "2026-12-08",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "阿里云计算有限公司",
+    "sellerTaxId": "91330106673959654P",
+    "items": [
+      {
+        "name": "*信息技术服务*云服务器ECS包年服务",
+        "spec": "4C8G",
+        "unit": "套",
+        "qty": "1",
+        "price": "2830.19",
+        "amount": 2830.19,
+        "taxRate": "6%",
+        "taxAmount": 169.81
+      }
+    ],
+    "itemName": "*信息技术服务*云服务器ECS包年服务",
+    "amountExclTax": 2830.19,
+    "taxRate": "6%",
+    "taxAmount": 169.81,
+    "totalAmount": 3000.0,
+    "totalUpper": "叁仟元整",
+    "remark": "订单号：2026120899812 合同HT-2026-089",
+    "checkCode": "",
+    "issuer": "李明"
+  },
+  {
+    "filename": "03_全电普通发票_华住酒店.pdf",
+    "kind": "shudian_pdf",
+    "invoiceType": "电子发票（普通发票）",
+    "invoiceCode": "",
+    "invoiceNumber": "26112000000184920315",
+    "issueDate": "2026-12-10",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "汉庭星空（上海）酒店管理有限公司北京中关村分公司",
+    "sellerTaxId": "91110108556841293M",
+    "items": [
+      {
+        "name": "*住宿服务*住宿费",
+        "spec": "大床房",
+        "unit": "间夜",
+        "qty": "2",
+        "price": "305.825",
+        "amount": 611.65,
+        "taxRate": "3%",
+        "taxAmount": 18.35
+      }
+    ],
+    "itemName": "*住宿服务*住宿费",
+    "amountExclTax": 611.65,
+    "taxRate": "3%",
+    "taxAmount": 18.35,
+    "totalAmount": 630.0,
+    "totalUpper": "陆佰叁拾元整",
+    "remark": "入住2026-12-08至2026-12-10 房号802",
+    "issuer": "陈静"
+  },
+  {
+    "filename": "04_全电专用发票_京东办公.xml",
+    "kind": "shudian_xml",
+    "invoiceType": "电子发票（增值税专用发票）",
+    "invoiceCode": "",
+    "invoiceNumber": "26112000000295831426",
+    "issueDate": "2026-12-11",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "北京京东世纪信息技术有限公司",
+    "sellerTaxId": "91110302562134916R",
+    "items": [
+      {
+        "name": "*纸制品*得力A4打印纸5箱",
+        "spec": "70g 500张/包",
+        "unit": "箱",
+        "qty": "5",
+        "price": "160.00",
+        "amount": 800.0,
+        "taxRate": "13%",
+        "taxAmount": 104.0
+      },
+      {
+        "name": "*办公用品*签字笔套装",
+        "spec": "0.5mm黑色",
+        "unit": "盒",
+        "qty": "4",
+        "price": "50.00",
+        "amount": 200.0,
+        "taxRate": "13%",
+        "taxAmount": 26.0
+      }
+    ],
+    "itemName": "*纸制品*得力A4打印纸5箱；*办公用品*签字笔套装",
+    "amountExclTax": 1000.0,
+    "taxRate": "13%",
+    "taxAmount": 130.0,
+    "totalAmount": 1130.0,
+    "totalUpper": "壹仟壹佰叁拾元整",
+    "remark": "京东企业购单号JD202612118832",
+    "issuer": "周伟"
+  },
+  {
+    "filename": "05_OFD电子发票_瑞幸餐饮.ofd",
+    "kind": "ofd_with_attach",
+    "invoiceType": "增值税电子普通发票",
+    "invoiceCode": "031002300211",
+    "invoiceNumber": "76543218",
+    "issueDate": "2026-12-12",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "瑞幸咖啡（北京）有限公司",
+    "sellerTaxId": "91110105MA019X221K",
+    "items": [
+      {
+        "name": "*餐饮服务*团队加班餐饮费",
+        "spec": "",
+        "unit": "批",
+        "qty": "1",
+        "price": "320.75",
+        "amount": 320.75,
+        "taxRate": "6%",
+        "taxAmount": 19.25
+      }
+    ],
+    "itemName": "*餐饮服务*团队加班餐饮费",
+    "amountExclTax": 320.75,
+    "taxRate": "6%",
+    "taxAmount": 19.25,
+    "totalAmount": 340.0,
+    "totalUpper": "叁佰肆拾元整",
+    "remark": "门店：中关村壹号店 报销人：张明",
+    "issuer": "赵敏"
+  },
+  {
+    "filename": "06_OFD纯版面发票_顺丰快递.ofd",
+    "kind": "ofd_content_only",
+    "invoiceType": "电子发票（普通发票）",
+    "invoiceCode": "",
+    "invoiceNumber": "26442000000377129044",
+    "issueDate": "2026-12-14",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "深圳顺丰泰森控股（集团）有限公司",
+    "sellerTaxId": "91440300678554921G",
+    "items": [
+      {
+        "name": "*物流辅助服务*标快快递费",
+        "spec": "",
+        "unit": "票",
+        "qty": "2",
+        "price": "41.51",
+        "amount": 83.02,
+        "taxRate": "6%",
+        "taxAmount": 4.98
+      }
+    ],
+    "itemName": "*物流辅助服务*标快快递费",
+    "amountExclTax": 83.02,
+    "taxRate": "6%",
+    "taxAmount": 4.98,
+    "totalAmount": 88.0,
+    "totalUpper": "捌拾捌元整",
+    "remark": "运单号：SF1498273645120",
+    "issuer": "孙浩"
+  },
+  {
+    "filename": "07_重复发票测试_滴滴出行副本.pdf",
+    "kind": "vat_pdf",
+    "isDuplicate": true,
+    "invoiceType": "增值税电子普通发票",
+    "invoiceCode": "011002300111",
+    "invoiceNumber": "48291035",
+    "issueDate": "2026-12-05",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "滴滴出行科技有限公司",
+    "sellerTaxId": "911201163409833307",
+    "items": [
+      {
+        "name": "*运输服务*客运服务费",
+        "spec": "",
+        "unit": "次",
+        "qty": "1",
+        "price": "188.68",
+        "amount": 188.68,
+        "taxRate": "6%",
+        "taxAmount": 11.32
+      }
+    ],
+    "itemName": "*运输服务*客运服务费",
+    "amountExclTax": 188.68,
+    "taxRate": "6%",
+    "taxAmount": 11.32,
+    "totalAmount": 200.0,
+    "totalUpper": "贰佰元整",
+    "remark": "行程：北京西站-中关村软件园 订单DD2026120501",
+    "checkCode": "84920 18374 62910 38472",
+    "issuer": "王芳"
+  },
+  {
+    "filename": "08_全电普通发票_中国铁路客票.pdf",
+    "kind": "shudian_pdf",
+    "invoiceType": "电子发票（普通发票）",
+    "invoiceCode": "",
+    "invoiceNumber": "26112000000466198201",
+    "issueDate": "2026-12-15",
+    "buyerName": "北京轻舟科技有限公司",
+    "buyerTaxId": "91110108MA01QZ882X",
+    "sellerName": "中国铁路北京局集团有限公司",
+    "sellerTaxId": "91110000101122334K",
+    "items": [
+      {
+        "name": "*运输服务*高铁客运服务费",
+        "spec": "G1次二等座",
+        "unit": "张",
+        "qty": "1",
+        "price": "507.34",
+        "amount": 507.34,
+        "taxRate": "9%",
+        "taxAmount": 45.66
+      }
+    ],
+    "itemName": "*运输服务*高铁客运服务费",
+    "amountExclTax": 507.34,
+    "taxRate": "9%",
+    "taxAmount": 45.66,
+    "totalAmount": 553.0,
+    "totalUpper": "伍佰伍拾叁元整",
+    "remark": "G1次 北京南-上海虹桥 乘车人：李华",
+    "issuer": "系统自动开具"
+  }
+]
