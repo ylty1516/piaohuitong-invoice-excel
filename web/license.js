@@ -5,7 +5,7 @@
  * - Free Web Demo limits (up to 5 invoices per batch; Excel + duplicate check unlocked)
  * - Pro features (Unlimited batch, Auto-Renamer ZIP, A4 2-up/4-up PDF imposition)
  * - Cryptographic Ed25519 offline license verification via window.QZ_VERIFY_KEY / window.QZLicense
- * - Store upgrade CTA placeholder: https://qingzhou-tools.moyushe.workers.dev/buy?sku=INV
+ * - Store upgrade CTA placeholder: https://jungal.live/buy?sku=INV
  */
 (function (root, factory) {
   var api = factory(root);
@@ -20,7 +20,7 @@
 
   var PRODUCT_SKU = "INV";
   var FREE_BATCH_LIMIT = 5;
-  var STORE_URL = "https://qingzhou-tools.moyushe.workers.dev/buy?sku=INV";
+  var STORE_URL = "https://jungal.live/buy?sku=INV";
 
   function isDesktopOrOfflinePro() {
     if (!root) return false;

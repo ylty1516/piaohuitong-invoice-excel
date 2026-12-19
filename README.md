@@ -13,12 +13,12 @@ Processing China electronic invoices (*Fapiao* / 发票) for expense reimburseme
 
 - **Web App (Zero-Install, 100% Browser Local)**: Runs via bundled `PDF.js`, `JSZip`, and `pdf-lib` with zero external CDN dependencies. Includes a 1-click synthetic demo dataset.
 - **Python CLI (MIT)**: Batch parse directories of PDF/OFD/XML invoices into styled Excel, standardized renamed folders, and A4 2-up / 4-up print PDFs.
-- **Windows Standalone Pro EXE**: Zero-setup single-file offline desktop app for non-technical finance/HR staff — [Get PiaoHuiTong Pro (Lifetime Offline License)](https://qingzhou-tools.moyushe.workers.dev/buy?sku=INV).
+- **Windows Standalone Pro EXE**: Zero-setup single-file offline desktop app for non-technical finance/HR staff — [Get PiaoHuiTong Pro (Lifetime Offline License)](https://jungal.live/buy?sku=INV).
 
 
 ![票汇通 PiaoHuiTong Cover](assets/cover-invoice.png)
 
-🌐 **Live Zero-Upload Browser Demo (1-Click Synthetic Chinese Invoices)**: **[https://qingzhou-tools.moyushe.workers.dev/invoice/](https://qingzhou-tools.moyushe.workers.dev/invoice/)**
+🌐 **Live Zero-Upload Browser Demo (1-Click Synthetic Chinese Invoices)**: **[https://jungal.live/invoice/](https://jungal.live/invoice/)**
 
 | Batch Parse + Red Duplicate Alert | Expense Category Breakdown | A4 2-Up / 4-Up Print Imposition |
 | :---: | :---: | :---: |
@@ -87,7 +87,7 @@ python tests/test_py_engine.py
 | Windows 免环境单文件 `.exe`（双击即用、无黑框） | ❌ 需配置 Python | **✅ 开箱即用，附赠离线网页专业版 + 说明书** |
 
 > 🚀 **不想折腾 Python 环境？需要开箱即用的 Windows 独立离线专业版 EXE + 无限批量激活密钥？**
-> 👉 [立即获取「票汇通专业版」（一次买断 · 永久离线 · 自动发货）](https://qingzhou-tools.moyushe.workers.dev/buy?sku=INV)
+> 👉 [立即获取「票汇通专业版」（一次买断 · 永久离线 · 自动发货）](https://jungal.live/buy?sku=INV)
 
 ---
 
@@ -106,10 +106,10 @@ MIT License © 2026 轻舟效率工坊 (QingZhou Tools)
 
 ## ⛵ QingZhou Studio Offline Productivity Suite / 轻舟效率工坊开源矩阵
 
-Explore all 3 privacy-first, zero-upload tools at **[https://qingzhou-tools.moyushe.workers.dev](https://qingzhou-tools.moyushe.workers.dev)** — or grab the **[All-Access 3-in-1 Offline Lifetime Bundle ($29)](https://qingzhou-tools.moyushe.workers.dev/buy?sku=ALL)** (includes all 3 Windows offline `.exe` editions + 1 universal Ed25519 Pro key).
+Explore all 3 privacy-first, zero-upload tools at **[https://jungal.live](https://jungal.live)** — or grab the **[All-Access 3-in-1 Offline Lifetime Bundle ($29)](https://jungal.live/buy?sku=ALL)** (includes all 3 Windows offline `.exe` editions + 1 universal Ed25519 Pro key).
 
 | Tool | What It Solves Locally | Free Online Demo | Open-Source Repo |
 | :--- | :--- | :---: | :---: |
-| 🎉 **StarAura 3D Raffle / 星耀年会 3D** | Offline 60fps 3D Big-Screen Party & Event Lucky Draw (Excel Import/Export, Zero Wi-Fi) | [Live Demo](https://qingzhou-tools.moyushe.workers.dev/lottery/) | [GitHub](https://github.com/ylty1516/xingyao-lottery-3d) |
-| 🧾 **PiaoHuiTong / 票汇通** *(this repo)* | 100% Local Chinese e-Invoice (PDF / OFD / XML) Batch Parser to Excel + Duplicate Check + A4 Print | [Live Demo](https://qingzhou-tools.moyushe.workers.dev/invoice/) | [GitHub](https://github.com/ylty1516/piaohuitong-invoice-excel) |
-| 🧰 **LocalBox Studio / 极速离线办公箱** | 100% Local Zero-Upload PDF (Merge/Split/Watermark/Compress) & Excel (Merge/Split/2-Table Diff) | [Live Demo](https://qingzhou-tools.moyushe.workers.dev/office/) | [GitHub](https://github.com/ylty1516/local-office-toolbox) |
+| 🎉 **StarAura 3D Raffle / 星耀年会 3D** | Offline 60fps 3D Big-Screen Party & Event Lucky Draw (Excel Import/Export, Zero Wi-Fi) | [Live Demo](https://jungal.live/lottery/) | [GitHub](https://github.com/ylty1516/xingyao-lottery-3d) |
+| 🧾 **PiaoHuiTong / 票汇通** *(this repo)* | 100% Local Chinese e-Invoice (PDF / OFD / XML) Batch Parser to Excel + Duplicate Check + A4 Print | [Live Demo](https://jungal.live/invoice/) | [GitHub](https://github.com/ylty1516/piaohuitong-invoice-excel) |
+| 🧰 **LocalBox Studio / 极速离线办公箱** | 100% Local Zero-Upload PDF (Merge/Split/Watermark/Compress) & Excel (Merge/Split/2-Table Diff) | [Live Demo](https://jungal.live/office/) | [GitHub](https://github.com/ylty1516/local-office-toolbox) |
