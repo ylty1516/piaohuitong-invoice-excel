@@ -106,10 +106,11 @@ MIT License © 2026 轻舟效率工坊 (QingZhou Tools)
 
 ## ⛵ QingZhou Studio Offline Productivity Suite / 轻舟效率工坊开源矩阵
 
-Explore all 3 privacy-first, zero-upload tools at **[https://jungal.live](https://jungal.live)** — or grab the **[All-Access 3-in-1 Offline Lifetime Bundle ($29)](https://jungal.live/buy?sku=ALL)** (includes all 3 Windows offline `.exe` editions + 1 universal Ed25519 Pro key).
+Explore all 4 privacy-first, zero-upload tools at **[https://jungal.live](https://jungal.live)** — or grab the **[All-Access Offline Lifetime Bundle ($29 — includes CineShot Pro + all 3 utilities)](https://jungal.live/buy?sku=ALL)** (includes all 3 Windows offline `.exe` editions + 1 universal Ed25519 Pro key).
 
 | Tool | What It Solves Locally | Free Online Demo | Open-Source Repo |
 | :--- | :--- | :---: | :---: |
+| 🎬 **CineShot Studio / 录屏工坊** *(Flagship)* | 100% Local Windows & Browser Screen Studio Alternative — Spring Auto-Zoom, OBS MP4 Motion Scan & 48kHz AAC WebCodecs MP4/GIF | [Live Studio](https://jungal.live/studio/) | [GitHub](https://github.com/ylty1516/cineshot-studio) |
 | 🎉 **StarAura 3D Raffle / 星耀年会 3D** | Offline 60fps 3D Big-Screen Party & Event Lucky Draw (Excel Import/Export, Zero Wi-Fi) | [Live Demo](https://jungal.live/lottery/) | [GitHub](https://github.com/ylty1516/xingyao-lottery-3d) |
 | 🧾 **PiaoHuiTong / 票汇通** *(this repo)* | 100% Local Chinese e-Invoice (PDF / OFD / XML) Batch Parser to Excel + Duplicate Check + A4 Print | [Live Demo](https://jungal.live/invoice/) | [GitHub](https://github.com/ylty1516/piaohuitong-invoice-excel) |
 | 🧰 **LocalBox Studio / 极速离线办公箱** | 100% Local Zero-Upload PDF (Merge/Split/Watermark/Compress) & Excel (Merge/Split/2-Table Diff) | [Live Demo](https://jungal.live/office/) | [GitHub](https://github.com/ylty1516/local-office-toolbox) |
